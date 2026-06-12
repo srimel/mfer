@@ -1,6 +1,6 @@
 {
   "name": "mfer",
-  "version": "4.0.1",
+  "version": "4.1.0",
   "description": "CLI tool designed to sensibly run micro-frontends from the terminal.",
   "bin": {
     "mfer": "dist/index.js"
